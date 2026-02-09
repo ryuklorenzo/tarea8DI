@@ -25,6 +25,7 @@ import javax.swing.JTextArea;
 import javax.swing.SwingUtilities;
 
 /**
+ * Clase principal del Takeorder y la Calculadora
  * @autor Angel Lorenzo-Penalva Lozano 2ºDAM
  * @versión 1.0
  *
@@ -53,6 +54,7 @@ public class GuiSwingOrderWinALP extends JFrame {
     private final int INPUT_WIDTH_RIGHT = 130;
     private final int FIELD_WIDTH_MAX = 420;
     private final int FIELD_WIDTH_LEFT = 270;
+    
 
     public GuiSwingOrderWinALP() {
         initComponents();

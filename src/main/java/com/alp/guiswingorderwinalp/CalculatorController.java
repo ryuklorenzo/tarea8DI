@@ -6,6 +6,12 @@ import javafx.scene.control.Button;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage; // IMPORTANTE: Esta línea faltaba si te daba error en Stage
 
+/**
+ * Realiza suma, multiplicación, resta y división. El resultado se muestra en el mismo TextField.
+ * @param display El TextField donde se muestra el resultado y se introducen los números.
+ * @return El resultado de la operación realizada entre num1 y num2.
+ * 
+ */
 public class CalculatorController {
     @FXML private TextField display;
     private double num1 = 0;
