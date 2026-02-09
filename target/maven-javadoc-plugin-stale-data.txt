@@ -1,0 +1,54 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-classpath
+'C:/Users/USUARIO/.m2/repository/org/openjfx/javafx-controls/17.0.2/javafx-controls-17.0.2.jar;C:/Users/USUARIO/.m2/repository/org/openjfx/javafx-controls/17.0.2/javafx-controls-17.0.2-win.jar;C:/Users/USUARIO/.m2/repository/org/openjfx/javafx-graphics/17.0.2/javafx-graphics-17.0.2.jar;C:/Users/USUARIO/.m2/repository/org/openjfx/javafx-graphics/17.0.2/javafx-graphics-17.0.2-win.jar;C:/Users/USUARIO/.m2/repository/org/openjfx/javafx-base/17.0.2/javafx-base-17.0.2.jar;C:/Users/USUARIO/.m2/repository/org/openjfx/javafx-base/17.0.2/javafx-base-17.0.2-win.jar;C:/Users/USUARIO/.m2/repository/org/openjfx/javafx-fxml/17.0.2/javafx-fxml-17.0.2.jar;C:/Users/USUARIO/.m2/repository/org/openjfx/javafx-fxml/17.0.2/javafx-fxml-17.0.2-win.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+23
+-sourcepath
+'C:/Users/USUARIO/Escritorio/tareas GASPAR/tarea8DI/GuiJavaFXFXMLOrderWinALP/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/USUARIO/Escritorio/tareas GASPAR/tarea8DI/GuiJavaFXFXMLOrderWinALP/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'GuiSwingOrderWinALP 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'GuiSwingOrderWinALP 1.0-SNAPSHOT API'
+com.alp.guiswingorderwinalp
+C:\Users\USUARIO\.m2\repository\org\openjfx\javafx-controls\17.0.2\javafx-controls-17.0.2.jar = 1770116451294
+C:\Users\USUARIO\.m2\repository\org\openjfx\javafx-controls\17.0.2\javafx-controls-17.0.2-win.jar = 1770116451511
+C:\Users\USUARIO\.m2\repository\org\openjfx\javafx-graphics\17.0.2\javafx-graphics-17.0.2.jar = 1770116451403
+C:\Users\USUARIO\.m2\repository\org\openjfx\javafx-graphics\17.0.2\javafx-graphics-17.0.2-win.jar = 1770116451634
+C:\Users\USUARIO\.m2\repository\org\openjfx\javafx-base\17.0.2\javafx-base-17.0.2.jar = 1770116451332
+C:\Users\USUARIO\.m2\repository\org\openjfx\javafx-base\17.0.2\javafx-base-17.0.2-win.jar = 1770116451445
+C:\Users\USUARIO\.m2\repository\org\openjfx\javafx-fxml\17.0.2\javafx-fxml-17.0.2.jar = 1770116451369
+C:\Users\USUARIO\.m2\repository\org\openjfx\javafx-fxml\17.0.2\javafx-fxml-17.0.2-win.jar = 1770116451437
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\src\main\java = 1770649413069
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\allclasses-index.html = 1770650318292
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\allpackages-index.html = 1770650318297
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\element-list = 1770650318197
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\help-doc.html = 1770650318326
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\index-all.html = 1770650318315
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\index.html = 1770650318321
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\javadoc.bat = 1770649988579
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\member-search-index.js = 1770650318303
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\module-search-index.js = 1770650318298
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\overview-tree.html = 1770650318275
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\package-search-index.js = 1770650318300
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\search.html = 1770650318318
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\serialized-form.html = 1770650318252
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\tag-search-index.js = 1770650318304
+C:\Users\USUARIO\Escritorio\tareas GASPAR\tarea8DI\GuiJavaFXFXMLOrderWinALP\target\reports\apidocs\type-search-index.js = 1770650318302

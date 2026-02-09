@@ -26,8 +26,8 @@ import javax.swing.SwingUtilities;
 
 /**
  * Clase principal del Takeorder y la Calculadora
- * @autor Angel Lorenzo-Penalva Lozano 2ºDAM
- * @versión 1.0
+ * @author Angel Lorenzo-Penalva Lozano 2ºDAM
+ * @version 1.0
  *
  */
 public class GuiSwingOrderWinALP extends JFrame {
