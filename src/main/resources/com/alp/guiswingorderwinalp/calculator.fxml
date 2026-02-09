@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.input.*?>
+
+<VBox spacing="10" alignment="CENTER" prefWidth="300" prefHeight="480" 
+      style="-fx-background-color: #2c3e50; -fx-padding: 0 0 20 0;"
+      xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="com.alp.guiswingorderwinalp.CalculatorController">
+
+    <MenuBar>
+        <menus>
+            <Menu text="App">
+                <items>
+                    <MenuItem text="Cerrar" onAction="#onCloseClick" accelerator="Ctrl+Q" />
+                </items>
+            </Menu>
+            <Menu text="Edición">
+                <items>
+                    <MenuItem text="Limpiar" onAction="#onClearClick" accelerator="Ctrl+DELETE" />
+                </items>
+            </Menu>
+        </menus>
+    </MenuBar>
+    
+    <VBox spacing="10" alignment="CENTER" style="-fx-padding: 0 20 0 20;">
+        
+        <TextField fx:id="display" editable="false" alignment="CENTER_RIGHT" 
+                   style="-fx-font-size: 24; -fx-background-color: #ecf0f1; -fx-min-height: 50;"
+                   accessibleText="Pantalla de resultados" 
+                   accessibleHelp="Muestra los números introducidos y el resultado"/>
+    
+        <GridPane hgap="10" vgap="10" alignment="CENTER">
+            
+            <Button text="7" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="0" GridPane.rowIndex="0" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Siete" accessibleHelp="Insertar número 7">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/7.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="8" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="1" GridPane.rowIndex="0" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Ocho" accessibleHelp="Insertar número 8">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/8.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="9" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="2" GridPane.rowIndex="0" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Nueve" accessibleHelp="Insertar número 9">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/9.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="/" onAction="#onOperatorClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="3" GridPane.rowIndex="0" 
+                    style="-fx-base: #e67e22;" contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Dividir" accessibleHelp="Operador de división">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/dividir.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+
+            <Button text="4" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="0" GridPane.rowIndex="1" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Cuatro" accessibleHelp="Insertar número 4">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/4.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="5" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="1" GridPane.rowIndex="1" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Cinco" accessibleHelp="Insertar número 5">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/5.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="6" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="2" GridPane.rowIndex="1" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Seis" accessibleHelp="Insertar número 6">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/6.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="*" onAction="#onOperatorClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="3" GridPane.rowIndex="1" 
+                    style="-fx-base: #e67e22;" contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Multiplicar" accessibleHelp="Operador de multiplicación">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/por.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+
+            <Button text="1" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="0" GridPane.rowIndex="2" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Uno" accessibleHelp="Insertar número 1">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/1.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="2" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="1" GridPane.rowIndex="2" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Dos" accessibleHelp="Insertar número 2">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/2.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="3" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="2" GridPane.rowIndex="2" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Tres" accessibleHelp="Insertar número 3">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/3.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="-" onAction="#onOperatorClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="3" GridPane.rowIndex="2" 
+                    style="-fx-base: #e67e22;" contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Restar" accessibleHelp="Operador de resta">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/menos.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+
+            <Button text="C" onAction="#onClearClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="0" GridPane.rowIndex="3" 
+                    style="-fx-base: #e74c3c;" contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Borrar" accessibleHelp="Borrar todo el contenido">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/clear.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="0" onAction="#onNumberClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="1" GridPane.rowIndex="3" 
+                    contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Cero" accessibleHelp="Insertar número 0">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/0.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="=" onAction="#onEqualClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="2" GridPane.rowIndex="3" 
+                    style="-fx-base: #2ecc71;" contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Igual" accessibleHelp="Calcular resultado">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/igual.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            <Button text="+" onAction="#onOperatorClick" prefWidth="60" prefHeight="60" GridPane.columnIndex="3" GridPane.rowIndex="3" 
+                    style="-fx-base: #e67e22;" contentDisplay="GRAPHIC_ONLY"
+                    accessibleText="Sumar" accessibleHelp="Operador de suma">
+                <graphic>
+                    <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                        <image><Image url="@../../../vr/mas.png"/></image>
+                    </ImageView>
+                </graphic>
+            </Button>
+        </GridPane>
+    </VBox>
+</VBox>
